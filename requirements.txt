@@ -1,0 +1,7 @@
+# 项目依赖
+langgraph
+langchain-openai
+mem0ai
+python-dotenv
+langchain
+streamlit
